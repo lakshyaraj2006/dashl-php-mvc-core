@@ -1,8 +1,8 @@
 <?php
 
-namespace app\core;
+namespace dashl\phpmvc;
 
-use app\core\middlewares\BaseMiddleware;
+use dashl\phpmvc\middlewares\BaseMiddleware;
 
 class Controller {
     public string $layout = 'main';

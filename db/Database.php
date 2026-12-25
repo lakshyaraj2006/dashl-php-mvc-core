@@ -1,8 +1,8 @@
 <?php
 
-namespace app\core\db;
+namespace dashl\phpmvc\db;
 
-use app\core\Application;
+use dashl\phpmvc\Application;
 
 class Database
 {

@@ -1,8 +1,8 @@
 <?php
 
-namespace app\core\form;
+namespace dashl\phpmvc\form;
 
-use app\core\Model;
+use dashl\phpmvc\Model;
 
 abstract class BaseField
 {

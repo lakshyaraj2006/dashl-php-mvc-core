@@ -1,10 +1,10 @@
 <?php
 
-namespace app\core\middlewares;
+namespace dashl\phpmvc\middlewares;
 
-use app\core\Application;
-use app\core\exception\UnauthorizedException;
-use app\core\middlewares\BaseMiddleware;
+use dashl\phpmvc\Application;
+use dashl\phpmvc\exception\UnauthorizedException;
+use dashl\phpmvc\middlewares\BaseMiddleware;
 
 class AuthMiddleware extends BaseMiddleware
 {

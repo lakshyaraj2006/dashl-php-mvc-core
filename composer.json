@@ -2,7 +2,7 @@
     "name": "dashl/php-mvc-core",
     "autoload": {
         "psr-4": {
-            "Dashl\\PhpMvcCore\\": "src/"
+            "dashl\\phpmvc\\": "."
         }
     },
     "authors": [

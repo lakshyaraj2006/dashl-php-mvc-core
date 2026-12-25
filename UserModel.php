@@ -1,8 +1,8 @@
 <?php
 
-namespace app\core;
+namespace dashl\phpmvc;
 
-use app\core\db\DbModel;
+use dashl\phpmvc\db\DbModel;
 
 abstract class UserModel extends DbModel
 {

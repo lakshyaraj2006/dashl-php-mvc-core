@@ -1,8 +1,8 @@
 <?php
 
-namespace app\core;
+namespace dashl\phpmvc;
 
-use app\core\exception\NotFoundException;
+use dashl\phpmvc\exception\NotFoundException;
 
 class Router {
     protected array $routes = [];

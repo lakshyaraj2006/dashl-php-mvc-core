@@ -1,8 +1,8 @@
 <?php
 
-namespace app\core;
+namespace dashl\phpmvc;
 
-use app\enums\ValidationRules;
+use dashl\phpmvc\enums\ValidationRules;
 
 abstract class Model
 {

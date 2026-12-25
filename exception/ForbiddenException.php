@@ -1,6 +1,6 @@
 <?php
 
-namespace app\core\exception;
+namespace dashl\phpmvc\exception;
 
 class ForbiddenException extends \Exception
 {

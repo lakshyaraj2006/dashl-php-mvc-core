@@ -1,8 +1,8 @@
 <?php
 
-namespace app\core\form;
+namespace dashl\phpmvc\form;
 
-use app\core\form\BaseField;
+use dashl\phpmvc\form\BaseField;
 
 class TextareaField extends BaseField
 {

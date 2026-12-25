@@ -1,9 +1,9 @@
 <?php
 
-namespace app\core;
+namespace dashl\phpmvc;
 
-use app\core\db\Database;
-use app\core\db\DbModel;
+use dashl\phpmvc\db\Database;
+use dashl\phpmvc\db\DbModel;
 
 class Application {
     public static string $ROOT_DIR;

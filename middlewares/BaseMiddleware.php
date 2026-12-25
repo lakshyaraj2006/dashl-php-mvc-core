@@ -1,6 +1,6 @@
 <?php
 
-namespace app\core\middlewares;
+namespace dashl\phpmvc\middlewares;
 
 abstract class BaseMiddleware
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace app\core;
+namespace dashl\phpmvc;
 
 class Response {
     public function sendStatusCode(int $code) {

@@ -1,9 +1,9 @@
 <?php
 
-namespace app\core\db;
+namespace dashl\phpmvc\db;
 
-use app\core\Application;
-use app\core\Model;
+use dashl\phpmvc\Application;
+use dashl\phpmvc\Model;
 
 abstract class DbModel extends Model
 {
