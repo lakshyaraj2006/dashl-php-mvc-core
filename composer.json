@@ -1,0 +1,15 @@
+{
+    "name": "dashl/php-mvc-core",
+    "autoload": {
+        "psr-4": {
+            "Dashl\\PhpMvcCore\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Lakshyaraj Dash",
+            "email": "189126809+lakshyaraj2006@users.noreply.github.com"
+        }
+    ],
+    "require": {}
+}
